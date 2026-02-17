@@ -1,0 +1,12 @@
+notion-client>=2.2.0
+python-frontmatter>=1.1.0
+markdown-it-py>=3.0.0
+mdit-py-plugins>=0.4.0
+typer[all]>=0.12.0
+rich>=13.7.0
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+python-dotenv>=1.0.0
+tenacity>=8.2.0
+pytest>=8.0.0
+pytest-cov>=4.1.0
